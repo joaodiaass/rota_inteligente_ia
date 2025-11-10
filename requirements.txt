@@ -1,0 +1,6 @@
+# requirements.txt
+networkx
+scikit-learn
+matplotlib
+numpy
+pandas
